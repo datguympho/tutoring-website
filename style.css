@@ -1,6 +1,5 @@
-
-:root
-{--bg:#fff;
+:root{
+    --bg:#fff;
     --bg2:#f5f3ee;
     --tx:#111;
     --mu:#555;
@@ -8,20 +7,22 @@
     --gl:#f2b01e;
     --cd:#fff;
     --bd:#e4dfd2;
-    --hero:#0a0a0a}
+    --hero:#0a0a0a
+}
 
-@media(prefers-color-scheme:dark)
-{:root:not([data-theme="light"])
+@media(prefers-color-scheme:dark){
+    :root:not([data-theme="light"])
     {--bg:#0a0a0a;
         --bg2:#121212;
         --tx:#f4f4f4;
         --mu:#a8a8a8;
         --gold:#f2b01e;
         --cd:#171717;
-        --bd:#2a2a2a}}
+        --bd:#2a2a2a}
+    }
 
-:root[data-theme="dark"]
-{--bg:#0a0a0a;
+:root[data-theme="dark"]{
+    --bg:#0a0a0a;
     --bg2:#121212;
     --tx:#f4f4f4;
     --mu:#a8a8a8;
@@ -29,10 +30,15 @@
     --cd:#171717;
     --bd:#2a2a2a}
 
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{
+    box-sizing:border-box}
+    
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:70px
+}
 
-:root
-{padding-top:env(safe-area-inset-top,0px);
+:root{padding-top:env(safe-area-inset-top,0px);
     padding-bottom:env(safe-area-inset-bottom,0px)}
 
 body
