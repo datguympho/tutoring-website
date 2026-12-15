@@ -416,19 +416,82 @@
         <span>
             Subjects *
         </span>
-        <div class="ck" id="rs"></div>
+        <div class="ck" id="rs">
+            <checkbox>
+                <input type="checkbox" id="sub1" value="Mathematics">
+                <label for="sub1">Mathematics</label>
+            </checkbox>
+            <checkbox>
+                <input type="checkbox" id="sub2" value="Physical Sciences">
+                <label for="sub2">Physical Sciences</label>
+            </checkbox>
+            <checkbox>
+                <input type="checkbox" id="sub3" value="Life Sciences">
+                <label for="sub3">Life Sciences</label>
+            </checkbox>
+            <checkbox>
+                <input type="checkbox" id="sub4" value="Geography">
+                <label for="sub4">Geography</label>
+            </checkbox>
+            <checkbox>
+                <input type="checkbox" id="sub5" value="English">
+                <label for="sub5">English</label>
+            </checkbox>
+            <checkbox>
+                <input type="checkbox" id="sub6" value="Setswana">
+                <label for="sub6">Setswana</label>
+            </checkbox>
+        </div>
     </div>
     <div class="f">
         <label for="pk2">
             Package *
         </label>
-        <select id="pk2"></select>
+        <select id="pk2">
+            <optgroup label="Starter Package">
+                <option value="starter">
+                    Starter Package – R150 per month
+                </option>
+            </optgroup>
+            <optgroup label="Focus Package">
+                <option value="focus">
+                    Focus Package – R250 per month
+                </option>
+            </optgroup>
+            <optgroup label="Performance Package">
+                <option value="performance">
+                    Performance Package – R400 per month
+                </option>
+            </optgroup>
+        </select>
     </div>
     <div class="f">
         <label for="pg">
             Preferred learning programme
         </label>
-        <select id="pg"></select>
+        <select id="pg">
+            <option value="none">
+                Monthly Package
+            </option>
+            <option value="dna">
+                DNA: Code of Life
+            </option>
+            <option>
+                Matric Examination Preparation
+            </option>
+            <option>
+                Subject-Specific Revision
+            </option>
+            <option>
+                Holiday Revision Classes
+            </option>
+            <option>
+                Special Examination Preparation
+            </option>
+            <option>
+                Grade 12 Class of 2027
+            </option>
+        </select>
     </div>
     <div class="full">
         <button class="btn" type="submit">Submit registration</button>

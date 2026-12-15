@@ -1,4 +1,3 @@
-
 const WA="27691309694",wa=t=>"https://wa.me/"+WA+(t?"?text="+encodeURIComponent(t):"");
 const SOC=[{n:"Facebook",u:""},{n:"Instagram",u:""},{n:"TikTok",u:""}];
 const PK=[{n:"Starter",p:150,f:["Up to 1 subject","1 online lesson per week","Basic homework support","Weekly academic guidance","Teacher support"]},
